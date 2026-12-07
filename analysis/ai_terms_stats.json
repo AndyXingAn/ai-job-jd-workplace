@@ -1,0 +1,2201 @@
+{
+  "corpus": {
+    "total_files": 10128,
+    "docs_scanned": 10128,
+    "empty_body": 0,
+    "collected_date": "2026-12-06",
+    "timezone": "America/New_York",
+    "scope": "companies/*/*.md; 岗位名称+职责+任职要求+加分项; 排除 URL/采集日期等元数据"
+  },
+  "broad": [
+    {
+      "term": "AI",
+      "tf": 30250,
+      "df": 6692
+    },
+    {
+      "term": "人工智能",
+      "tf": 3721,
+      "df": 3273
+    },
+    {
+      "term": "算法",
+      "tf": 28679,
+      "df": 7328
+    },
+    {
+      "term": "模型",
+      "tf": 48322,
+      "df": 8387
+    }
+  ],
+  "terms": [
+    {
+      "term": "大模型/LLM",
+      "category": "基础模型与架构",
+      "tf": 31599,
+      "df": 7364,
+      "df_pct": 72.71
+    },
+    {
+      "term": "Python",
+      "category": "工具与框架",
+      "tf": 5377,
+      "df": 5200,
+      "df_pct": 51.34
+    },
+    {
+      "term": "Agent/智能体",
+      "category": "Agent与应用",
+      "tf": 25326,
+      "df": 4779,
+      "df_pct": 47.19
+    },
+    {
+      "term": "多模态",
+      "category": "基础模型与架构",
+      "tf": 10345,
+      "df": 3506,
+      "df_pct": 34.62
+    },
+    {
+      "term": "C++/高性能语言",
+      "category": "工具与框架",
+      "tf": 3860,
+      "df": 3460,
+      "df_pct": 34.16
+    },
+    {
+      "term": "机器学习/ML",
+      "category": "算法方向",
+      "tf": 6351,
+      "df": 3360,
+      "df_pct": 33.18
+    },
+    {
+      "term": "深度学习/DL",
+      "category": "算法方向",
+      "tf": 4375,
+      "df": 2841,
+      "df_pct": 28.05
+    },
+    {
+      "term": "评测/Benchmark",
+      "category": "数据与评测",
+      "tf": 8675,
+      "df": 2562,
+      "df_pct": 25.3
+    },
+    {
+      "term": "PyTorch",
+      "category": "工具与框架",
+      "tf": 2414,
+      "df": 2314,
+      "df_pct": 22.85
+    },
+    {
+      "term": "AI应用/落地",
+      "category": "Agent与应用",
+      "tf": 3666,
+      "df": 2136,
+      "df_pct": 21.09
+    },
+    {
+      "term": "NLP/自然语言处理",
+      "category": "算法方向",
+      "tf": 2968,
+      "df": 1880,
+      "df_pct": 18.56
+    },
+    {
+      "term": "生成式模型/AIGC",
+      "category": "基础模型与架构",
+      "tf": 3952,
+      "df": 1815,
+      "df_pct": 17.92
+    },
+    {
+      "term": "强化学习/RL",
+      "category": "训练与对齐",
+      "tf": 3051,
+      "df": 1749,
+      "df_pct": 17.27
+    },
+    {
+      "term": "RAG",
+      "category": "Agent与应用",
+      "tf": 2385,
+      "df": 1588,
+      "df_pct": 15.68
+    },
+    {
+      "term": "GPU/加速卡",
+      "category": "工程与基础设施",
+      "tf": 4118,
+      "df": 1575,
+      "df_pct": 15.55
+    },
+    {
+      "term": "Function Calling/工具调用",
+      "category": "Agent与应用",
+      "tf": 2610,
+      "df": 1567,
+      "df_pct": 15.47
+    },
+    {
+      "term": "推理优化/加速",
+      "category": "推理与部署",
+      "tf": 2985,
+      "df": 1520,
+      "df_pct": 15.01
+    },
+    {
+      "term": "计算机视觉/CV",
+      "category": "算法方向",
+      "tf": 2281,
+      "df": 1451,
+      "df_pct": 14.33
+    },
+    {
+      "term": "推荐算法",
+      "category": "算法方向",
+      "tf": 4783,
+      "df": 1383,
+      "df_pct": 13.66
+    },
+    {
+      "term": "Prompt/提示工程",
+      "category": "Agent与应用",
+      "tf": 1847,
+      "df": 1300,
+      "df_pct": 12.84
+    },
+    {
+      "term": "SFT/指令微调",
+      "category": "训练与对齐",
+      "tf": 1854,
+      "df": 1295,
+      "df_pct": 12.79
+    },
+    {
+      "term": "TensorFlow",
+      "category": "工具与框架",
+      "tf": 1321,
+      "df": 1252,
+      "df_pct": 12.36
+    },
+    {
+      "term": "分布式系统",
+      "category": "工程与基础设施",
+      "tf": 1594,
+      "df": 1197,
+      "df_pct": 11.82
+    },
+    {
+      "term": "Post-Training",
+      "category": "训练与对齐",
+      "tf": 2146,
+      "df": 1165,
+      "df_pct": 11.5
+    },
+    {
+      "term": "量化",
+      "category": "推理与部署",
+      "tf": 1788,
+      "df": 1151,
+      "df_pct": 11.36
+    },
+    {
+      "term": "微调/Fine-tuning",
+      "category": "训练与对齐",
+      "tf": 1477,
+      "df": 1117,
+      "df_pct": 11.03
+    },
+    {
+      "term": "高性能计算/HPC",
+      "category": "工程与基础设施",
+      "tf": 1794,
+      "df": 1103,
+      "df_pct": 10.89
+    },
+    {
+      "term": "VLM/视觉语言模型",
+      "category": "基础模型与架构",
+      "tf": 1552,
+      "df": 1058,
+      "df_pct": 10.45
+    },
+    {
+      "term": "预训练",
+      "category": "训练与对齐",
+      "tf": 1872,
+      "df": 1038,
+      "df_pct": 10.25
+    },
+    {
+      "term": "数据标注/合成",
+      "category": "数据与评测",
+      "tf": 1397,
+      "df": 890,
+      "df_pct": 8.79
+    },
+    {
+      "term": "Transformer",
+      "category": "基础模型与架构",
+      "tf": 989,
+      "df": 870,
+      "df_pct": 8.59
+    },
+    {
+      "term": "分布式训练",
+      "category": "训练与对齐",
+      "tf": 1241,
+      "df": 866,
+      "df_pct": 8.55
+    },
+    {
+      "term": "AI平台/MLOps",
+      "category": "工程与基础设施",
+      "tf": 1478,
+      "df": 798,
+      "df_pct": 7.88
+    },
+    {
+      "term": "搜索算法",
+      "category": "算法方向",
+      "tf": 1644,
+      "df": 781,
+      "df_pct": 7.71
+    },
+    {
+      "term": "数据挖掘",
+      "category": "算法方向",
+      "tf": 1010,
+      "df": 729,
+      "df_pct": 7.2
+    },
+    {
+      "term": "RLHF",
+      "category": "训练与对齐",
+      "tf": 929,
+      "df": 700,
+      "df_pct": 6.91
+    },
+    {
+      "term": "基座模型/Foundation Model",
+      "category": "基础模型与架构",
+      "tf": 1044,
+      "df": 693,
+      "df_pct": 6.84
+    },
+    {
+      "term": "知识库/向量检索",
+      "category": "Agent与应用",
+      "tf": 1036,
+      "df": 662,
+      "df_pct": 6.54
+    },
+    {
+      "term": "Kubernetes/容器",
+      "category": "工程与基础设施",
+      "tf": 1268,
+      "df": 648,
+      "df_pct": 6.4
+    },
+    {
+      "term": "数据清洗/治理",
+      "category": "数据与评测",
+      "tf": 1023,
+      "df": 640,
+      "df_pct": 6.32
+    },
+    {
+      "term": "对话系统/Chatbot",
+      "category": "Agent与应用",
+      "tf": 861,
+      "df": 620,
+      "df_pct": 6.12
+    },
+    {
+      "term": "CUDA",
+      "category": "工程与基础设施",
+      "tf": 914,
+      "df": 607,
+      "df_pct": 5.99
+    },
+    {
+      "term": "Spark/大数据",
+      "category": "工具与框架",
+      "tf": 1337,
+      "df": 576,
+      "df_pct": 5.69
+    },
+    {
+      "term": "规划/Planning",
+      "category": "Agent与应用",
+      "tf": 680,
+      "df": 572,
+      "df_pct": 5.65
+    },
+    {
+      "term": "vLLM",
+      "category": "推理与部署",
+      "tf": 663,
+      "df": 568,
+      "df_pct": 5.61
+    },
+    {
+      "term": "多模态生成/图像生成",
+      "category": "算法方向",
+      "tf": 1348,
+      "df": 565,
+      "df_pct": 5.58
+    },
+    {
+      "term": "Serving/模型服务",
+      "category": "推理与部署",
+      "tf": 805,
+      "df": 563,
+      "df_pct": 5.56
+    },
+    {
+      "term": "扩散模型/Diffusion",
+      "category": "基础模型与架构",
+      "tf": 825,
+      "df": 556,
+      "df_pct": 5.49
+    },
+    {
+      "term": "MCP",
+      "category": "Agent与应用",
+      "tf": 766,
+      "df": 540,
+      "df_pct": 5.33
+    },
+    {
+      "term": "广告算法",
+      "category": "算法方向",
+      "tf": 1442,
+      "df": 525,
+      "df_pct": 5.18
+    },
+    {
+      "term": "知识蒸馏",
+      "category": "训练与对齐",
+      "tf": 678,
+      "df": 508,
+      "df_pct": 5.02
+    },
+    {
+      "term": "LangChain/LlamaIndex",
+      "category": "工具与框架",
+      "tf": 744,
+      "df": 479,
+      "df_pct": 4.73
+    },
+    {
+      "term": "训练集群/调度",
+      "category": "工程与基础设施",
+      "tf": 639,
+      "df": 464,
+      "df_pct": 4.58
+    },
+    {
+      "term": "Megatron",
+      "category": "工具与框架",
+      "tf": 511,
+      "df": 458,
+      "df_pct": 4.52
+    },
+    {
+      "term": "记忆/Memory",
+      "category": "Agent与应用",
+      "tf": 572,
+      "df": 454,
+      "df_pct": 4.48
+    },
+    {
+      "term": "DPO",
+      "category": "训练与对齐",
+      "tf": 515,
+      "df": 402,
+      "df_pct": 3.97
+    },
+    {
+      "term": "端侧/边缘部署",
+      "category": "推理与部署",
+      "tf": 802,
+      "df": 397,
+      "df_pct": 3.92
+    },
+    {
+      "term": "SGLang",
+      "category": "推理与部署",
+      "tf": 457,
+      "df": 388,
+      "df_pct": 3.83
+    },
+    {
+      "term": "异构计算",
+      "category": "工程与基础设施",
+      "tf": 708,
+      "df": 387,
+      "df_pct": 3.82
+    },
+    {
+      "term": "开源模型族",
+      "category": "基础模型与架构",
+      "tf": 773,
+      "df": 386,
+      "df_pct": 3.81
+    },
+    {
+      "term": "Embedding/表征",
+      "category": "基础模型与架构",
+      "tf": 438,
+      "df": 368,
+      "df_pct": 3.63
+    },
+    {
+      "term": "监控/可观测",
+      "category": "工程与基础设施",
+      "tf": 428,
+      "df": 352,
+      "df_pct": 3.48
+    },
+    {
+      "term": "DeepSpeed",
+      "category": "工具与框架",
+      "tf": 388,
+      "df": 352,
+      "df_pct": 3.48
+    },
+    {
+      "term": "安全对齐/Guardrails",
+      "category": "数据与评测",
+      "tf": 898,
+      "df": 350,
+      "df_pct": 3.46
+    },
+    {
+      "term": "语音/ASR/TTS",
+      "category": "算法方向",
+      "tf": 1012,
+      "df": 342,
+      "df_pct": 3.38
+    },
+    {
+      "term": "因果推断",
+      "category": "算法方向",
+      "tf": 541,
+      "df": 335,
+      "df_pct": 3.31
+    },
+    {
+      "term": "TensorRT/TRT-LLM",
+      "category": "推理与部署",
+      "tf": 389,
+      "df": 320,
+      "df_pct": 3.16
+    },
+    {
+      "term": "GRPO",
+      "category": "训练与对齐",
+      "tf": 409,
+      "df": 312,
+      "df_pct": 3.08
+    },
+    {
+      "term": "PPO",
+      "category": "训练与对齐",
+      "tf": 353,
+      "df": 296,
+      "df_pct": 2.92
+    },
+    {
+      "term": "MoE",
+      "category": "基础模型与架构",
+      "tf": 416,
+      "df": 278,
+      "df_pct": 2.74
+    },
+    {
+      "term": "数据并行/模型并行",
+      "category": "训练与对齐",
+      "tf": 463,
+      "df": 276,
+      "df_pct": 2.73
+    },
+    {
+      "term": "偏好对齐/Alignment",
+      "category": "训练与对齐",
+      "tf": 331,
+      "df": 270,
+      "df_pct": 2.67
+    },
+    {
+      "term": "持续学习",
+      "category": "训练与对齐",
+      "tf": 340,
+      "df": 269,
+      "df_pct": 2.66
+    },
+    {
+      "term": "Workflow/工作流",
+      "category": "Agent与应用",
+      "tf": 304,
+      "df": 269,
+      "df_pct": 2.66
+    },
+    {
+      "term": "KV Cache",
+      "category": "推理与部署",
+      "tf": 345,
+      "df": 250,
+      "df_pct": 2.47
+    },
+    {
+      "term": "世界模型",
+      "category": "基础模型与架构",
+      "tf": 599,
+      "df": 245,
+      "df_pct": 2.42
+    },
+    {
+      "term": "模型压缩",
+      "category": "推理与部署",
+      "tf": 291,
+      "df": 243,
+      "df_pct": 2.4
+    },
+    {
+      "term": "奖励模型/RM",
+      "category": "训练与对齐",
+      "tf": 331,
+      "df": 238,
+      "df_pct": 2.35
+    },
+    {
+      "term": "Triton",
+      "category": "推理与部署",
+      "tf": 299,
+      "df": 238,
+      "df_pct": 2.35
+    },
+    {
+      "term": "知识图谱",
+      "category": "算法方向",
+      "tf": 296,
+      "df": 236,
+      "df_pct": 2.33
+    },
+    {
+      "term": "数字人",
+      "category": "算法方向",
+      "tf": 543,
+      "df": 233,
+      "df_pct": 2.3
+    },
+    {
+      "term": "图算法/GNN",
+      "category": "算法方向",
+      "tf": 284,
+      "df": 226,
+      "df_pct": 2.23
+    },
+    {
+      "term": "CoT/思维链",
+      "category": "Agent与应用",
+      "tf": 283,
+      "df": 219,
+      "df_pct": 2.16
+    },
+    {
+      "term": "幻觉/Hallucination",
+      "category": "数据与评测",
+      "tf": 250,
+      "df": 218,
+      "df_pct": 2.15
+    },
+    {
+      "term": "风控算法",
+      "category": "算法方向",
+      "tf": 371,
+      "df": 216,
+      "df_pct": 2.13
+    },
+    {
+      "term": "Ray",
+      "category": "工具与框架",
+      "tf": 254,
+      "df": 205,
+      "df_pct": 2.02
+    },
+    {
+      "term": "剪枝/稀疏",
+      "category": "推理与部署",
+      "tf": 269,
+      "df": 198,
+      "df_pct": 1.95
+    },
+    {
+      "term": "Feature Store/特征",
+      "category": "工程与基础设施",
+      "tf": 218,
+      "df": 175,
+      "df_pct": 1.73
+    },
+    {
+      "term": "LoRA/PEFT",
+      "category": "基础模型与架构",
+      "tf": 231,
+      "df": 154,
+      "df_pct": 1.52
+    },
+    {
+      "term": "scikit-learn/XGBoost",
+      "category": "工具与框架",
+      "tf": 185,
+      "df": 136,
+      "df_pct": 1.34
+    },
+    {
+      "term": "SLAM/三维",
+      "category": "算法方向",
+      "tf": 277,
+      "df": 127,
+      "df_pct": 1.25
+    },
+    {
+      "term": "OCR",
+      "category": "算法方向",
+      "tf": 213,
+      "df": 125,
+      "df_pct": 1.23
+    },
+    {
+      "term": "混合精度训练",
+      "category": "训练与对齐",
+      "tf": 148,
+      "df": 121,
+      "df_pct": 1.19
+    },
+    {
+      "term": "PaddlePaddle",
+      "category": "工具与框架",
+      "tf": 135,
+      "df": 117,
+      "df_pct": 1.16
+    },
+    {
+      "term": "投机解码",
+      "category": "推理与部署",
+      "tf": 153,
+      "df": 112,
+      "df_pct": 1.11
+    },
+    {
+      "term": "VAE",
+      "category": "基础模型与架构",
+      "tf": 108,
+      "df": 97,
+      "df_pct": 0.96
+    },
+    {
+      "term": "目标检测/分割",
+      "category": "算法方向",
+      "tf": 156,
+      "df": 96,
+      "df_pct": 0.95
+    },
+    {
+      "term": "Attention/注意力",
+      "category": "基础模型与架构",
+      "tf": 109,
+      "df": 96,
+      "df_pct": 0.95
+    },
+    {
+      "term": "CNN/卷积神经网络",
+      "category": "基础模型与架构",
+      "tf": 93,
+      "df": 92,
+      "df_pct": 0.91
+    },
+    {
+      "term": "存储/Checkpoint",
+      "category": "工程与基础设施",
+      "tf": 146,
+      "df": 88,
+      "df_pct": 0.87
+    },
+    {
+      "term": "Hugging Face/Transformers库",
+      "category": "工具与框架",
+      "tf": 93,
+      "df": 83,
+      "df_pct": 0.82
+    },
+    {
+      "term": "GAN",
+      "category": "基础模型与架构",
+      "tf": 77,
+      "df": 70,
+      "df_pct": 0.69
+    },
+    {
+      "term": "Ablation/消融",
+      "category": "数据与评测",
+      "tf": 82,
+      "df": 69,
+      "df_pct": 0.68
+    },
+    {
+      "term": "RNN/LSTM",
+      "category": "基础模型与架构",
+      "tf": 92,
+      "df": 68,
+      "df_pct": 0.67
+    },
+    {
+      "term": "Tokenizer/分词",
+      "category": "基础模型与架构",
+      "tf": 89,
+      "df": 68,
+      "df_pct": 0.67
+    },
+    {
+      "term": "ONNX",
+      "category": "推理与部署",
+      "tf": 79,
+      "df": 64,
+      "df_pct": 0.63
+    },
+    {
+      "term": "时序/预测",
+      "category": "算法方向",
+      "tf": 129,
+      "df": 62,
+      "df_pct": 0.61
+    },
+    {
+      "term": "JAX/Flax",
+      "category": "工具与框架",
+      "tf": 63,
+      "df": 60,
+      "df_pct": 0.59
+    },
+    {
+      "term": "批处理/Continuous Batching",
+      "category": "推理与部署",
+      "tf": 62,
+      "df": 56,
+      "df_pct": 0.55
+    },
+    {
+      "term": "FlashAttention",
+      "category": "基础模型与架构",
+      "tf": 57,
+      "df": 52,
+      "df_pct": 0.51
+    },
+    {
+      "term": "OpenCV",
+      "category": "工具与框架",
+      "tf": 31,
+      "df": 30,
+      "df_pct": 0.3
+    },
+    {
+      "term": "MLA/GQA",
+      "category": "基础模型与架构",
+      "tf": 21,
+      "df": 18,
+      "df_pct": 0.18
+    },
+    {
+      "term": "MindSpore",
+      "category": "工具与框架",
+      "tf": 20,
+      "df": 17,
+      "df_pct": 0.17
+    },
+    {
+      "term": "Position Encoding",
+      "category": "基础模型与架构",
+      "tf": 15,
+      "df": 11,
+      "df_pct": 0.11
+    },
+    {
+      "term": "梯度检查点",
+      "category": "训练与对齐",
+      "tf": 6,
+      "df": 6,
+      "df_pct": 0.06
+    }
+  ],
+  "discovery_top": [
+    {
+      "term": "大模型",
+      "tf": 23902,
+      "df": 6435
+    },
+    {
+      "term": "多模态",
+      "tf": 10239,
+      "df": 3495
+    },
+    {
+      "term": "机器学习",
+      "tf": 6017,
+      "df": 3253
+    },
+    {
+      "term": "深度学习",
+      "tf": 4005,
+      "df": 2738
+    },
+    {
+      "term": "智能体",
+      "tf": 3052,
+      "df": 1263
+    },
+    {
+      "term": "强化学习",
+      "tf": 3018,
+      "df": 1736
+    },
+    {
+      "term": "LLM",
+      "tf": 2428,
+      "df": 1681
+    },
+    {
+      "term": "生成式",
+      "tf": 1894,
+      "df": 1031
+    },
+    {
+      "term": "工具调用",
+      "tf": 1826,
+      "df": 1282
+    },
+    {
+      "term": "预训练",
+      "tf": 1810,
+      "df": 1003
+    },
+    {
+      "term": "量化",
+      "tf": 1673,
+      "df": 1149
+    },
+    {
+      "term": "推荐系统",
+      "tf": 1629,
+      "df": 921
+    },
+    {
+      "term": "RAG",
+      "tf": 1494,
+      "df": 1125
+    },
+    {
+      "term": "自然语言",
+      "tf": 1267,
+      "df": 1044
+    },
+    {
+      "term": "微调",
+      "tf": 1140,
+      "df": 883
+    },
+    {
+      "term": "计算机视觉",
+      "tf": 1088,
+      "df": 825
+    },
+    {
+      "term": "SFT",
+      "tf": 1083,
+      "df": 851
+    },
+    {
+      "term": "GPU",
+      "tf": 986,
+      "df": 502
+    },
+    {
+      "term": "Agentic",
+      "tf": 975,
+      "df": 603
+    },
+    {
+      "term": "PyTorch",
+      "tf": 935,
+      "df": 898
+    },
+    {
+      "term": "Prompt",
+      "tf": 693,
+      "df": 566
+    },
+    {
+      "term": "蒸馏",
+      "tf": 620,
+      "df": 483
+    },
+    {
+      "term": "RLHF",
+      "tf": 585,
+      "df": 477
+    },
+    {
+      "term": "世界模型",
+      "tf": 547,
+      "df": 230
+    },
+    {
+      "term": "MCP",
+      "tf": 515,
+      "df": 385
+    },
+    {
+      "term": "搜索算法",
+      "tf": 511,
+      "df": 335
+    },
+    {
+      "term": "MLLM",
+      "tf": 503,
+      "df": 467
+    },
+    {
+      "term": "VLM",
+      "tf": 482,
+      "df": 346
+    },
+    {
+      "term": "数字人",
+      "tf": 481,
+      "df": 212
+    },
+    {
+      "term": "TensorFlow",
+      "tf": 479,
+      "df": 471
+    },
+    {
+      "term": "推理加速",
+      "tf": 459,
+      "df": 398
+    },
+    {
+      "term": "AIGC",
+      "tf": 456,
+      "df": 302
+    },
+    {
+      "term": "DPO",
+      "tf": 425,
+      "df": 335
+    },
+    {
+      "term": "推理引擎",
+      "tf": 425,
+      "df": 287
+    },
+    {
+      "term": "Transformer",
+      "tf": 416,
+      "df": 377
+    },
+    {
+      "term": "Kubernetes",
+      "tf": 371,
+      "df": 250
+    },
+    {
+      "term": "vLLM",
+      "tf": 366,
+      "df": 303
+    },
+    {
+      "term": "广告算法",
+      "tf": 354,
+      "df": 195
+    },
+    {
+      "term": "Spark",
+      "tf": 343,
+      "df": 314
+    },
+    {
+      "term": "Megatron",
+      "tf": 338,
+      "df": 300
+    },
+    {
+      "term": "CUDA",
+      "tf": 316,
+      "df": 258
+    },
+    {
+      "term": "知识图谱",
+      "tf": 287,
+      "df": 227
+    },
+    {
+      "term": "GRPO",
+      "tf": 285,
+      "df": 233
+    },
+    {
+      "term": "DeepSpeed",
+      "tf": 280,
+      "df": 254
+    },
+    {
+      "term": "异构计算",
+      "tf": 279,
+      "df": 169
+    },
+    {
+      "term": "模型压缩",
+      "tf": 273,
+      "df": 236
+    },
+    {
+      "term": "PPO",
+      "tf": 268,
+      "df": 228
+    },
+    {
+      "term": "Diffusion",
+      "tf": 260,
+      "df": 218
+    },
+    {
+      "term": "语音识别",
+      "tf": 251,
+      "df": 156
+    },
+    {
+      "term": "指令微调",
+      "tf": 249,
+      "df": 232
+    },
+    {
+      "term": "Multi-Agent",
+      "tf": 238,
+      "df": 207
+    },
+    {
+      "term": "Benchmark",
+      "tf": 228,
+      "df": 159
+    },
+    {
+      "term": "MoE",
+      "tf": 220,
+      "df": 148
+    },
+    {
+      "term": "TensorRT",
+      "tf": 219,
+      "df": 182
+    },
+    {
+      "term": "扩散模型",
+      "tf": 210,
+      "df": 182
+    },
+    {
+      "term": "LangChain",
+      "tf": 209,
+      "df": 203
+    },
+    {
+      "term": "检索增强",
+      "tf": 207,
+      "df": 182
+    },
+    {
+      "term": "模型服务",
+      "tf": 203,
+      "df": 159
+    },
+    {
+      "term": "Triton",
+      "tf": 194,
+      "df": 152
+    },
+    {
+      "term": "Qwen",
+      "tf": 191,
+      "df": 134
+    },
+    {
+      "term": "语音合成",
+      "tf": 190,
+      "df": 116
+    },
+    {
+      "term": "Flink",
+      "tf": 188,
+      "df": 167
+    },
+    {
+      "term": "特征工程",
+      "tf": 167,
+      "df": 150
+    },
+    {
+      "term": "Ray",
+      "tf": 166,
+      "df": 132
+    },
+    {
+      "term": "偏好对齐",
+      "tf": 156,
+      "df": 140
+    },
+    {
+      "term": "NPU",
+      "tf": 152,
+      "df": 111
+    },
+    {
+      "term": "向量数据库",
+      "tf": 144,
+      "df": 123
+    },
+    {
+      "term": "Embedding",
+      "tf": 133,
+      "df": 108
+    },
+    {
+      "term": "TTS",
+      "tf": 133,
+      "df": 89
+    },
+    {
+      "term": "K8s",
+      "tf": 111,
+      "df": 90
+    },
+    {
+      "term": "FSDP",
+      "tf": 110,
+      "df": 102
+    },
+    {
+      "term": "LoRA",
+      "tf": 104,
+      "df": 95
+    },
+    {
+      "term": "ASR",
+      "tf": 104,
+      "df": 83
+    },
+    {
+      "term": "OCR",
+      "tf": 103,
+      "df": 91
+    },
+    {
+      "term": "训练平台",
+      "tf": 89,
+      "df": 62
+    },
+    {
+      "term": "算力调度",
+      "tf": 87,
+      "df": 74
+    },
+    {
+      "term": "CoT",
+      "tf": 86,
+      "df": 82
+    },
+    {
+      "term": "文生图",
+      "tf": 85,
+      "df": 70
+    },
+    {
+      "term": "Pytorch",
+      "tf": 83,
+      "df": 82
+    },
+    {
+      "term": "LlamaIndex",
+      "tf": 79,
+      "df": 79
+    },
+    {
+      "term": "benchmark",
+      "tf": 79,
+      "df": 56
+    },
+    {
+      "term": "VAE",
+      "tf": 71,
+      "df": 69
+    },
+    {
+      "term": "agentic",
+      "tf": 70,
+      "df": 36
+    },
+    {
+      "term": "CVR",
+      "tf": 69,
+      "df": 64
+    },
+    {
+      "term": "Tensorflow",
+      "tf": 63,
+      "df": 63
+    },
+    {
+      "term": "ONNX",
+      "tf": 62,
+      "df": 48
+    },
+    {
+      "term": "GBDT",
+      "tf": 61,
+      "df": 61
+    },
+    {
+      "term": "文生视频",
+      "tf": 60,
+      "df": 54
+    },
+    {
+      "term": "CTR",
+      "tf": 56,
+      "df": 50
+    },
+    {
+      "term": "函数调用",
+      "tf": 54,
+      "df": 48
+    },
+    {
+      "term": "LLaMA",
+      "tf": 51,
+      "df": 51
+    },
+    {
+      "term": "端侧部署",
+      "tf": 50,
+      "df": 43
+    },
+    {
+      "term": "CNN",
+      "tf": 50,
+      "df": 50
+    },
+    {
+      "term": "Alignment",
+      "tf": 49,
+      "df": 41
+    },
+    {
+      "term": "DNN",
+      "tf": 49,
+      "df": 48
+    },
+    {
+      "term": "DeepSeek",
+      "tf": 48,
+      "df": 39
+    },
+    {
+      "term": "GAN",
+      "tf": 46,
+      "df": 41
+    },
+    {
+      "term": "注意力机制",
+      "tf": 46,
+      "df": 42
+    },
+    {
+      "term": "prompt",
+      "tf": 43,
+      "df": 36
+    },
+    {
+      "term": "RNN",
+      "tf": 43,
+      "df": 43
+    }
+  ],
+  "novel_candidates": [
+    {
+      "term": "自然语言",
+      "tf": 1267,
+      "df": 1044
+    },
+    {
+      "term": "算力调度",
+      "tf": 87,
+      "df": 74
+    },
+    {
+      "term": "人类反馈",
+      "tf": 31,
+      "df": 29
+    },
+    {
+      "term": "Speculative",
+      "tf": 28,
+      "df": 27
+    },
+    {
+      "term": "speculative",
+      "tf": 5,
+      "df": 5
+    },
+    {
+      "term": "prompting",
+      "tf": 1,
+      "df": 1
+    },
+    {
+      "term": "prompts",
+      "tf": 1,
+      "df": 1
+    }
+  ],
+  "categories": {
+    "基础模型与架构": [
+      {
+        "term": "大模型/LLM",
+        "category": "基础模型与架构",
+        "tf": 31599,
+        "df": 7364,
+        "df_pct": 72.71
+      },
+      {
+        "term": "多模态",
+        "category": "基础模型与架构",
+        "tf": 10345,
+        "df": 3506,
+        "df_pct": 34.62
+      },
+      {
+        "term": "生成式模型/AIGC",
+        "category": "基础模型与架构",
+        "tf": 3952,
+        "df": 1815,
+        "df_pct": 17.92
+      },
+      {
+        "term": "VLM/视觉语言模型",
+        "category": "基础模型与架构",
+        "tf": 1552,
+        "df": 1058,
+        "df_pct": 10.45
+      },
+      {
+        "term": "Transformer",
+        "category": "基础模型与架构",
+        "tf": 989,
+        "df": 870,
+        "df_pct": 8.59
+      },
+      {
+        "term": "基座模型/Foundation Model",
+        "category": "基础模型与架构",
+        "tf": 1044,
+        "df": 693,
+        "df_pct": 6.84
+      },
+      {
+        "term": "扩散模型/Diffusion",
+        "category": "基础模型与架构",
+        "tf": 825,
+        "df": 556,
+        "df_pct": 5.49
+      },
+      {
+        "term": "开源模型族",
+        "category": "基础模型与架构",
+        "tf": 773,
+        "df": 386,
+        "df_pct": 3.81
+      },
+      {
+        "term": "Embedding/表征",
+        "category": "基础模型与架构",
+        "tf": 438,
+        "df": 368,
+        "df_pct": 3.63
+      },
+      {
+        "term": "MoE",
+        "category": "基础模型与架构",
+        "tf": 416,
+        "df": 278,
+        "df_pct": 2.74
+      },
+      {
+        "term": "世界模型",
+        "category": "基础模型与架构",
+        "tf": 599,
+        "df": 245,
+        "df_pct": 2.42
+      },
+      {
+        "term": "LoRA/PEFT",
+        "category": "基础模型与架构",
+        "tf": 231,
+        "df": 154,
+        "df_pct": 1.52
+      },
+      {
+        "term": "VAE",
+        "category": "基础模型与架构",
+        "tf": 108,
+        "df": 97,
+        "df_pct": 0.96
+      },
+      {
+        "term": "Attention/注意力",
+        "category": "基础模型与架构",
+        "tf": 109,
+        "df": 96,
+        "df_pct": 0.95
+      },
+      {
+        "term": "CNN/卷积神经网络",
+        "category": "基础模型与架构",
+        "tf": 93,
+        "df": 92,
+        "df_pct": 0.91
+      },
+      {
+        "term": "GAN",
+        "category": "基础模型与架构",
+        "tf": 77,
+        "df": 70,
+        "df_pct": 0.69
+      },
+      {
+        "term": "RNN/LSTM",
+        "category": "基础模型与架构",
+        "tf": 92,
+        "df": 68,
+        "df_pct": 0.67
+      },
+      {
+        "term": "Tokenizer/分词",
+        "category": "基础模型与架构",
+        "tf": 89,
+        "df": 68,
+        "df_pct": 0.67
+      },
+      {
+        "term": "FlashAttention",
+        "category": "基础模型与架构",
+        "tf": 57,
+        "df": 52,
+        "df_pct": 0.51
+      },
+      {
+        "term": "MLA/GQA",
+        "category": "基础模型与架构",
+        "tf": 21,
+        "df": 18,
+        "df_pct": 0.18
+      },
+      {
+        "term": "Position Encoding",
+        "category": "基础模型与架构",
+        "tf": 15,
+        "df": 11,
+        "df_pct": 0.11
+      }
+    ],
+    "工具与框架": [
+      {
+        "term": "Python",
+        "category": "工具与框架",
+        "tf": 5377,
+        "df": 5200,
+        "df_pct": 51.34
+      },
+      {
+        "term": "C++/高性能语言",
+        "category": "工具与框架",
+        "tf": 3860,
+        "df": 3460,
+        "df_pct": 34.16
+      },
+      {
+        "term": "PyTorch",
+        "category": "工具与框架",
+        "tf": 2414,
+        "df": 2314,
+        "df_pct": 22.85
+      },
+      {
+        "term": "TensorFlow",
+        "category": "工具与框架",
+        "tf": 1321,
+        "df": 1252,
+        "df_pct": 12.36
+      },
+      {
+        "term": "Spark/大数据",
+        "category": "工具与框架",
+        "tf": 1337,
+        "df": 576,
+        "df_pct": 5.69
+      },
+      {
+        "term": "LangChain/LlamaIndex",
+        "category": "工具与框架",
+        "tf": 744,
+        "df": 479,
+        "df_pct": 4.73
+      },
+      {
+        "term": "Megatron",
+        "category": "工具与框架",
+        "tf": 511,
+        "df": 458,
+        "df_pct": 4.52
+      },
+      {
+        "term": "DeepSpeed",
+        "category": "工具与框架",
+        "tf": 388,
+        "df": 352,
+        "df_pct": 3.48
+      },
+      {
+        "term": "Ray",
+        "category": "工具与框架",
+        "tf": 254,
+        "df": 205,
+        "df_pct": 2.02
+      },
+      {
+        "term": "scikit-learn/XGBoost",
+        "category": "工具与框架",
+        "tf": 185,
+        "df": 136,
+        "df_pct": 1.34
+      },
+      {
+        "term": "PaddlePaddle",
+        "category": "工具与框架",
+        "tf": 135,
+        "df": 117,
+        "df_pct": 1.16
+      },
+      {
+        "term": "Hugging Face/Transformers库",
+        "category": "工具与框架",
+        "tf": 93,
+        "df": 83,
+        "df_pct": 0.82
+      },
+      {
+        "term": "JAX/Flax",
+        "category": "工具与框架",
+        "tf": 63,
+        "df": 60,
+        "df_pct": 0.59
+      },
+      {
+        "term": "OpenCV",
+        "category": "工具与框架",
+        "tf": 31,
+        "df": 30,
+        "df_pct": 0.3
+      },
+      {
+        "term": "MindSpore",
+        "category": "工具与框架",
+        "tf": 20,
+        "df": 17,
+        "df_pct": 0.17
+      }
+    ],
+    "Agent与应用": [
+      {
+        "term": "Agent/智能体",
+        "category": "Agent与应用",
+        "tf": 25326,
+        "df": 4779,
+        "df_pct": 47.19
+      },
+      {
+        "term": "AI应用/落地",
+        "category": "Agent与应用",
+        "tf": 3666,
+        "df": 2136,
+        "df_pct": 21.09
+      },
+      {
+        "term": "RAG",
+        "category": "Agent与应用",
+        "tf": 2385,
+        "df": 1588,
+        "df_pct": 15.68
+      },
+      {
+        "term": "Function Calling/工具调用",
+        "category": "Agent与应用",
+        "tf": 2610,
+        "df": 1567,
+        "df_pct": 15.47
+      },
+      {
+        "term": "Prompt/提示工程",
+        "category": "Agent与应用",
+        "tf": 1847,
+        "df": 1300,
+        "df_pct": 12.84
+      },
+      {
+        "term": "知识库/向量检索",
+        "category": "Agent与应用",
+        "tf": 1036,
+        "df": 662,
+        "df_pct": 6.54
+      },
+      {
+        "term": "对话系统/Chatbot",
+        "category": "Agent与应用",
+        "tf": 861,
+        "df": 620,
+        "df_pct": 6.12
+      },
+      {
+        "term": "规划/Planning",
+        "category": "Agent与应用",
+        "tf": 680,
+        "df": 572,
+        "df_pct": 5.65
+      },
+      {
+        "term": "MCP",
+        "category": "Agent与应用",
+        "tf": 766,
+        "df": 540,
+        "df_pct": 5.33
+      },
+      {
+        "term": "记忆/Memory",
+        "category": "Agent与应用",
+        "tf": 572,
+        "df": 454,
+        "df_pct": 4.48
+      },
+      {
+        "term": "Workflow/工作流",
+        "category": "Agent与应用",
+        "tf": 304,
+        "df": 269,
+        "df_pct": 2.66
+      },
+      {
+        "term": "CoT/思维链",
+        "category": "Agent与应用",
+        "tf": 283,
+        "df": 219,
+        "df_pct": 2.16
+      }
+    ],
+    "算法方向": [
+      {
+        "term": "机器学习/ML",
+        "category": "算法方向",
+        "tf": 6351,
+        "df": 3360,
+        "df_pct": 33.18
+      },
+      {
+        "term": "深度学习/DL",
+        "category": "算法方向",
+        "tf": 4375,
+        "df": 2841,
+        "df_pct": 28.05
+      },
+      {
+        "term": "NLP/自然语言处理",
+        "category": "算法方向",
+        "tf": 2968,
+        "df": 1880,
+        "df_pct": 18.56
+      },
+      {
+        "term": "计算机视觉/CV",
+        "category": "算法方向",
+        "tf": 2281,
+        "df": 1451,
+        "df_pct": 14.33
+      },
+      {
+        "term": "推荐算法",
+        "category": "算法方向",
+        "tf": 4783,
+        "df": 1383,
+        "df_pct": 13.66
+      },
+      {
+        "term": "搜索算法",
+        "category": "算法方向",
+        "tf": 1644,
+        "df": 781,
+        "df_pct": 7.71
+      },
+      {
+        "term": "数据挖掘",
+        "category": "算法方向",
+        "tf": 1010,
+        "df": 729,
+        "df_pct": 7.2
+      },
+      {
+        "term": "多模态生成/图像生成",
+        "category": "算法方向",
+        "tf": 1348,
+        "df": 565,
+        "df_pct": 5.58
+      },
+      {
+        "term": "广告算法",
+        "category": "算法方向",
+        "tf": 1442,
+        "df": 525,
+        "df_pct": 5.18
+      },
+      {
+        "term": "语音/ASR/TTS",
+        "category": "算法方向",
+        "tf": 1012,
+        "df": 342,
+        "df_pct": 3.38
+      },
+      {
+        "term": "因果推断",
+        "category": "算法方向",
+        "tf": 541,
+        "df": 335,
+        "df_pct": 3.31
+      },
+      {
+        "term": "知识图谱",
+        "category": "算法方向",
+        "tf": 296,
+        "df": 236,
+        "df_pct": 2.33
+      },
+      {
+        "term": "数字人",
+        "category": "算法方向",
+        "tf": 543,
+        "df": 233,
+        "df_pct": 2.3
+      },
+      {
+        "term": "图算法/GNN",
+        "category": "算法方向",
+        "tf": 284,
+        "df": 226,
+        "df_pct": 2.23
+      },
+      {
+        "term": "风控算法",
+        "category": "算法方向",
+        "tf": 371,
+        "df": 216,
+        "df_pct": 2.13
+      },
+      {
+        "term": "SLAM/三维",
+        "category": "算法方向",
+        "tf": 277,
+        "df": 127,
+        "df_pct": 1.25
+      },
+      {
+        "term": "OCR",
+        "category": "算法方向",
+        "tf": 213,
+        "df": 125,
+        "df_pct": 1.23
+      },
+      {
+        "term": "目标检测/分割",
+        "category": "算法方向",
+        "tf": 156,
+        "df": 96,
+        "df_pct": 0.95
+      },
+      {
+        "term": "时序/预测",
+        "category": "算法方向",
+        "tf": 129,
+        "df": 62,
+        "df_pct": 0.61
+      }
+    ],
+    "数据与评测": [
+      {
+        "term": "评测/Benchmark",
+        "category": "数据与评测",
+        "tf": 8675,
+        "df": 2562,
+        "df_pct": 25.3
+      },
+      {
+        "term": "数据标注/合成",
+        "category": "数据与评测",
+        "tf": 1397,
+        "df": 890,
+        "df_pct": 8.79
+      },
+      {
+        "term": "数据清洗/治理",
+        "category": "数据与评测",
+        "tf": 1023,
+        "df": 640,
+        "df_pct": 6.32
+      },
+      {
+        "term": "安全对齐/Guardrails",
+        "category": "数据与评测",
+        "tf": 898,
+        "df": 350,
+        "df_pct": 3.46
+      },
+      {
+        "term": "幻觉/Hallucination",
+        "category": "数据与评测",
+        "tf": 250,
+        "df": 218,
+        "df_pct": 2.15
+      },
+      {
+        "term": "Ablation/消融",
+        "category": "数据与评测",
+        "tf": 82,
+        "df": 69,
+        "df_pct": 0.68
+      }
+    ],
+    "训练与对齐": [
+      {
+        "term": "强化学习/RL",
+        "category": "训练与对齐",
+        "tf": 3051,
+        "df": 1749,
+        "df_pct": 17.27
+      },
+      {
+        "term": "SFT/指令微调",
+        "category": "训练与对齐",
+        "tf": 1854,
+        "df": 1295,
+        "df_pct": 12.79
+      },
+      {
+        "term": "Post-Training",
+        "category": "训练与对齐",
+        "tf": 2146,
+        "df": 1165,
+        "df_pct": 11.5
+      },
+      {
+        "term": "微调/Fine-tuning",
+        "category": "训练与对齐",
+        "tf": 1477,
+        "df": 1117,
+        "df_pct": 11.03
+      },
+      {
+        "term": "预训练",
+        "category": "训练与对齐",
+        "tf": 1872,
+        "df": 1038,
+        "df_pct": 10.25
+      },
+      {
+        "term": "分布式训练",
+        "category": "训练与对齐",
+        "tf": 1241,
+        "df": 866,
+        "df_pct": 8.55
+      },
+      {
+        "term": "RLHF",
+        "category": "训练与对齐",
+        "tf": 929,
+        "df": 700,
+        "df_pct": 6.91
+      },
+      {
+        "term": "知识蒸馏",
+        "category": "训练与对齐",
+        "tf": 678,
+        "df": 508,
+        "df_pct": 5.02
+      },
+      {
+        "term": "DPO",
+        "category": "训练与对齐",
+        "tf": 515,
+        "df": 402,
+        "df_pct": 3.97
+      },
+      {
+        "term": "GRPO",
+        "category": "训练与对齐",
+        "tf": 409,
+        "df": 312,
+        "df_pct": 3.08
+      },
+      {
+        "term": "PPO",
+        "category": "训练与对齐",
+        "tf": 353,
+        "df": 296,
+        "df_pct": 2.92
+      },
+      {
+        "term": "数据并行/模型并行",
+        "category": "训练与对齐",
+        "tf": 463,
+        "df": 276,
+        "df_pct": 2.73
+      },
+      {
+        "term": "偏好对齐/Alignment",
+        "category": "训练与对齐",
+        "tf": 331,
+        "df": 270,
+        "df_pct": 2.67
+      },
+      {
+        "term": "持续学习",
+        "category": "训练与对齐",
+        "tf": 340,
+        "df": 269,
+        "df_pct": 2.66
+      },
+      {
+        "term": "奖励模型/RM",
+        "category": "训练与对齐",
+        "tf": 331,
+        "df": 238,
+        "df_pct": 2.35
+      },
+      {
+        "term": "混合精度训练",
+        "category": "训练与对齐",
+        "tf": 148,
+        "df": 121,
+        "df_pct": 1.19
+      },
+      {
+        "term": "梯度检查点",
+        "category": "训练与对齐",
+        "tf": 6,
+        "df": 6,
+        "df_pct": 0.06
+      }
+    ],
+    "工程与基础设施": [
+      {
+        "term": "GPU/加速卡",
+        "category": "工程与基础设施",
+        "tf": 4118,
+        "df": 1575,
+        "df_pct": 15.55
+      },
+      {
+        "term": "分布式系统",
+        "category": "工程与基础设施",
+        "tf": 1594,
+        "df": 1197,
+        "df_pct": 11.82
+      },
+      {
+        "term": "高性能计算/HPC",
+        "category": "工程与基础设施",
+        "tf": 1794,
+        "df": 1103,
+        "df_pct": 10.89
+      },
+      {
+        "term": "AI平台/MLOps",
+        "category": "工程与基础设施",
+        "tf": 1478,
+        "df": 798,
+        "df_pct": 7.88
+      },
+      {
+        "term": "Kubernetes/容器",
+        "category": "工程与基础设施",
+        "tf": 1268,
+        "df": 648,
+        "df_pct": 6.4
+      },
+      {
+        "term": "CUDA",
+        "category": "工程与基础设施",
+        "tf": 914,
+        "df": 607,
+        "df_pct": 5.99
+      },
+      {
+        "term": "训练集群/调度",
+        "category": "工程与基础设施",
+        "tf": 639,
+        "df": 464,
+        "df_pct": 4.58
+      },
+      {
+        "term": "异构计算",
+        "category": "工程与基础设施",
+        "tf": 708,
+        "df": 387,
+        "df_pct": 3.82
+      },
+      {
+        "term": "监控/可观测",
+        "category": "工程与基础设施",
+        "tf": 428,
+        "df": 352,
+        "df_pct": 3.48
+      },
+      {
+        "term": "Feature Store/特征",
+        "category": "工程与基础设施",
+        "tf": 218,
+        "df": 175,
+        "df_pct": 1.73
+      },
+      {
+        "term": "存储/Checkpoint",
+        "category": "工程与基础设施",
+        "tf": 146,
+        "df": 88,
+        "df_pct": 0.87
+      }
+    ],
+    "推理与部署": [
+      {
+        "term": "推理优化/加速",
+        "category": "推理与部署",
+        "tf": 2985,
+        "df": 1520,
+        "df_pct": 15.01
+      },
+      {
+        "term": "量化",
+        "category": "推理与部署",
+        "tf": 1788,
+        "df": 1151,
+        "df_pct": 11.36
+      },
+      {
+        "term": "vLLM",
+        "category": "推理与部署",
+        "tf": 663,
+        "df": 568,
+        "df_pct": 5.61
+      },
+      {
+        "term": "Serving/模型服务",
+        "category": "推理与部署",
+        "tf": 805,
+        "df": 563,
+        "df_pct": 5.56
+      },
+      {
+        "term": "端侧/边缘部署",
+        "category": "推理与部署",
+        "tf": 802,
+        "df": 397,
+        "df_pct": 3.92
+      },
+      {
+        "term": "SGLang",
+        "category": "推理与部署",
+        "tf": 457,
+        "df": 388,
+        "df_pct": 3.83
+      },
+      {
+        "term": "TensorRT/TRT-LLM",
+        "category": "推理与部署",
+        "tf": 389,
+        "df": 320,
+        "df_pct": 3.16
+      },
+      {
+        "term": "KV Cache",
+        "category": "推理与部署",
+        "tf": 345,
+        "df": 250,
+        "df_pct": 2.47
+      },
+      {
+        "term": "模型压缩",
+        "category": "推理与部署",
+        "tf": 291,
+        "df": 243,
+        "df_pct": 2.4
+      },
+      {
+        "term": "Triton",
+        "category": "推理与部署",
+        "tf": 299,
+        "df": 238,
+        "df_pct": 2.35
+      },
+      {
+        "term": "剪枝/稀疏",
+        "category": "推理与部署",
+        "tf": 269,
+        "df": 198,
+        "df_pct": 1.95
+      },
+      {
+        "term": "投机解码",
+        "category": "推理与部署",
+        "tf": 153,
+        "df": 112,
+        "df_pct": 1.11
+      },
+      {
+        "term": "ONNX",
+        "category": "推理与部署",
+        "tf": 79,
+        "df": 64,
+        "df_pct": 0.63
+      },
+      {
+        "term": "批处理/Continuous Batching",
+        "category": "推理与部署",
+        "tf": 62,
+        "df": 56,
+        "df_pct": 0.55
+      }
+    ]
+  }
+}
